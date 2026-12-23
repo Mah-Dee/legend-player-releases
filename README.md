@@ -22,15 +22,17 @@ A modern, fast, and customizable **desktop media player for Windows** (Music, Vi
 
 ## 📸 Screenshots
 
-<!-- Add your screenshots inside ./screenshots/ and they will render automatically here -->
-
-| Fullscreen Music Stage | Library & Queue |
+| RGB Fullscreen Mode | CD Mode |
 | :---: | :---: |
-| ![Fullscreen](screenshots/fullscreen-rgb.jpg) | ![Library](screenshots/library.jpg) |
+| ![RGB Fullscreen](screenshots/rgb-fullscreen.png) | ![CD Mode](screenshots/cd-mode.png) |
 
-| Video Player | Settings & Updates |
+| Synchronized Lyrics | Music Library |
 | :---: | :---: |
-| ![Video](screenshots/video-player.jpg) | ![Settings](screenshots/settings.jpg) |
+| ![Lyrics](screenshots/lyrics.png) | ![Music Library](screenshots/music-library.png) |
+
+| Video Player | Studio Equalizer |
+| :---: | :---: |
+| ![Video Player](screenshots/video-player.png) | ![Equalizer](screenshots/equalizer.png) |
 
 ---
 
